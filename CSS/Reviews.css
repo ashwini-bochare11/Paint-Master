@@ -1,0 +1,122 @@
+.reviews{
+    background-color: rgb(246, 234, 218);
+}
+.main_reviews{
+    /* border: 2px solid red; */
+}
+.outer_reviews{
+    /* border: 2px solid rgb(0, 255, 102); */
+    text-align: center;
+    /* width: 500px; */
+}
+.outer_reviews h1{
+    color: brown;
+    font-size: 50px;
+}
+.outer_reviews p{
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+/* Cards */
+
+.main_card{
+    /* border: 2px solid navy; */
+}
+.outer_card{
+    /* border: 2px solid grey; */
+    /* margin:20px; */
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+.inner_card{
+    /* border: 2px solid hotpink; */
+    background-color: white;
+    border-radius: 20px;
+    width: 400px;
+    padding: 15px;
+    margin: 20px;
+}
+.cardline1 p{
+    padding-top: 20px;
+}
+
+.cardhead{
+    /* border: 2px solid firebrick; */
+    display: flex;
+
+}
+.cardhead1{
+    padding-left: 30px;
+    align-content: center;
+}
+.cardhead1 p{
+    /* margin: 0px; */
+    font-size: 15px;
+    padding-top: 0px;
+}
+.cardhead1 h3{
+    font-size: 20px;
+    margin-bottom: 0px;
+}
+
+
+
+
+.cardline1 img{
+    width: 60px;
+    border: 1px solid black;
+    border-radius: 40px;
+}
+
+
+
+        
+/* love paintmaster  */
+
+.main_point{
+    text-align: center;
+}
+.main_point h1{
+    color: brown;
+    font-size: 30px;
+    padding-bottom: 10px;
+}
+.main_point p{
+    font-size: 20px;
+
+}
+
+
+@media(max-width: 1000px){
+    .outer_card{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+@media(max-width:600px){
+    .outer_reviews h1{
+        font-size: 35px;
+    }
+    .outer_reviews p{
+        font-size: 15px;
+    }
+    .cardline1 p{
+        font-size: 13px;
+    }
+    .cardhead1 p{
+        font-size: 10px;
+    }
+    .cardhead1 h3{
+        font-size: 15px;
+    }
+    .main_point h1{
+        font-size: 20px;
+    }
+    .main_point p{
+        font-size: 15px;
+    }
+}

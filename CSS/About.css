@@ -1,0 +1,191 @@
+.about{
+    background-color: rgb(232, 227, 220);
+}
+.main_about img{
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+}
+
+.who_are_we{
+    text-align: center;
+}
+.who_are_we h1{
+    font-size: 50px;
+    color: brown;
+    padding: 20px;
+}
+.who_are_we p{
+    font-size: 25px;
+    padding: 0px 150px;
+}
+
+
+/* Our Mission */
+.our_mission{
+
+    /* border: 1px solid red; */
+   
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.our_inner_mission {
+
+    margin: 170px 0px 40px 0px;
+
+
+}
+.our_inner_mission h1{
+    font-size: 40px;
+    color: brown; 
+    padding-left: 30px;
+    margin: 20px;
+    margin-left: 0px;
+}
+.our_inner_mission p{
+    font-size: 20px;
+    padding-left: 30px;
+}
+
+
+/* why_color_matters */
+.why_color_matters{
+    padding: 40px 0px;
+    /* border: 2px solid darkblue; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.why_color_matters h1{
+    font-size: 40px;
+    color: brown; 
+    padding-right: 30px;
+    margin: 20px;
+    margin-left: 0px;
+}
+.why_color_matters p{
+    font-size: 20px;
+    padding-right: 30px;
+}
+
+
+/* crafted_with_purpose */
+.crafted_with_purpose{
+    
+    padding: 40px 0px;
+    /* border: 2px solid rgb(0, 139, 83); */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.crafted_with_purpose h1{
+    font-size: 40px;
+    color: brown; 
+    padding-left: 30px;
+    margin: 20px;
+    margin-left: 0px;
+}
+.crafted_with_purpose p{
+    font-size: 20px;
+    padding-left: 30px;
+}
+
+
+/* last_card */
+
+.last_card{
+    background-color: rgb(227, 199, 162);
+    text-align: center;
+    padding: 60px;
+    
+}
+.last_card h1{
+    font-size: 45px;
+    color: brown;
+    padding: 20px;
+}
+.last_card p{
+    font-size: 20px;
+}
+.last_card button{
+    width: 150px;
+    height: 60px;
+    border-radius:30px ;
+    background-color: coral;
+    font-size: 20px;
+    margin: 30px;
+}
+
+
+
+@media(max-width: 1200px){
+    .main_about img{
+        width: 600px;
+        height: 350px;
+    }
+        .who_are_we p{
+        padding: 60px;
+    }
+    
+}
+@media(max-width:1000px){
+    .who_are_we p{
+        padding: 30px;
+    }
+    .main_about img{
+        width: 500px;
+        height: 250px;
+   }
+    .our_mission{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .our_inner_mission{
+        margin:30px;
+        margin-top: 0px;
+        
+    }
+    .our_inner_mission p {
+        padding: 0px;
+    }
+    .our_inner_mission h1 {
+        padding: 0px;
+
+    }
+    .why_color_matters{
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .why_color_matters p{
+         padding: 0px;
+    }
+    .why_color_matters h1{
+         padding: 0px;
+    }
+    .crafted_with_purpose{
+        flex-direction: column;
+        text-align: center;
+    }
+    .crafted_with_purpose p{
+         padding: 0px;
+    }
+    .crafted_with_purpose h1{
+         padding: 0px;
+    }
+    
+}
+@media(max-width:530px){
+    .who_are_we p{
+        padding:5px;
+    }
+    .main_about img{
+        width: 300px;
+        height: 180px;
+   }
+}
